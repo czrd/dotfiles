@@ -2,8 +2,6 @@ alias v=nvim
 alias g=git
 alias t=tmux
 alias lg=lazygit
-alias cc=claude
-alias c=codex
 
 # bat-cat
 if command -v bat &> /dev/null; then
