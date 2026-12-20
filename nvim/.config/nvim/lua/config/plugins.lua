@@ -187,7 +187,15 @@ require("lazy").setup({
   "nvim-lua/popup.nvim",
   "gelguy/wilder.nvim",
   "SmiteshP/nvim-navic",
-  { "windwp/nvim-autopairs", event = "InsertEnter", config = true },
+  {
+    "windwp/nvim-autopairs",
+    event = "InsertEnter",
+    config = function()
+      require("nvim-autopair").setup {
+        disable_filetype = { "ocaml", "rust" },
+      }
+    end,
+  },
   {
     "windwp/nvim-ts-autotag",
     config = function()
