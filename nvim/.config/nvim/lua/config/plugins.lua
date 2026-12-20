@@ -89,7 +89,7 @@ require("lazy").setup({
   {
     "petertriho/nvim-scrollbar",
     config = function()
-      require("scrollbar").setup { show_in_active_only = true }
+      require("scrollbar").setup()
     end,
   },
   {
